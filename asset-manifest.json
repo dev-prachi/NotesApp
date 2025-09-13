@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/NotesApp/static/css/main.f38d2f3f.css",
+    "main.js": "/NotesApp/static/js/main.04422279.js",
+    "index.html": "/NotesApp/index.html",
+    "main.f38d2f3f.css.map": "/NotesApp/static/css/main.f38d2f3f.css.map",
+    "main.04422279.js.map": "/NotesApp/static/js/main.04422279.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f38d2f3f.css",
+    "static/js/main.04422279.js"
+  ]
+}
